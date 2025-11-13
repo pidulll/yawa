@@ -1,0 +1,1 @@
+python -m locust -f locust_matchmaking_test.py --users 1500 --spawn-rate 150

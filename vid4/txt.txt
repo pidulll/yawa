@@ -1,0 +1,1 @@
+python -m locust -f locust_telecom_chat.py --users 2000 --spawn-rate 100

@@ -1,0 +1,2 @@
+cd "C:\Users\razae\OneDrive\Desktop\Sir Daryll"
+.\k6.exe run .\vid2\banking_load_test.js

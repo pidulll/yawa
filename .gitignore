@@ -1,0 +1,12 @@
+# Ignore big files
+*.zip
+*.mp4
+*.exe
+*.iso
+*.mkv
+
+# Ignore folders
+node_modules/
+__pycache__/
+dataset/
+uploads/
